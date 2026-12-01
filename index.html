@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Countopia</title>
+<style>
+body{font-family:Arial;text-align:center;background:#fff5f8;margin:0;padding:30px}
+h1{color:#ff4d8d;font-size:40px}
+p{color:#555}
+.box{background:white;padding:25px;border-radius:20px;box-shadow:0 5px 20px #00000015;max-width:400px;margin:auto}
+#num{font-size:80px;color:#ff4d8d;margin:10px}
+button{font-size:22px;padding:12px 22px;border:none;border-radius:15px;cursor:pointer;margin:5px}
+.plus{background:#ff4d8d;color:white}
+.minus{background:#ffe0ec;color:#ff4d8d}
+.reset{background:#eee;color:#333}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>Countopia ✨</h1>
+<p>اضغطي عشان تعدي</p>
+<div id="num">0</div>
+<button class="minus" onclick="change(-1)">-</button>
+<button class="plus" onclick="change(1)">+</button>
+<br><br>
+<button class="reset" onclick="reset()">تصفير</button>
+</div>
+<script>
+let c=0;
+function change(n){c+=n;document.getElementById('num').innerText=c}
+function reset(){c=0;document.getElementById('num').innerText=c}
+</script>
+</body>
+</html>
